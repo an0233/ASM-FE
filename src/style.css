@@ -1,0 +1,35 @@
+/* Header */
+/*tìm kiếm */
+form button {
+  background: none;
+  border: none;
+  color: #6c757d;
+}
+form button:hover {
+  color: #000;
+}
+
+/* Home */
+.product-card {
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+/* Back to Top Button */
+#btn-back-to-top {
+  display: none;
+  z-index: 9999;
+}
